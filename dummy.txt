@@ -1,1 +1,6 @@
+  Lorem IPSUM
 DUMMY
+a=2
+b=3
+env=0
+c=a+b
